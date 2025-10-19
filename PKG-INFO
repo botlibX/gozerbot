@@ -1,0 +1,29 @@
+Metadata-Version: 1.1
+Name: gozerbot
+Version: 1.0.3
+Summary: irc bot and xmpp bot in one
+Home-page: http://pikacode.com/bthate/gozerbot
+Author: Bart Thate
+Author-email: bthate@dds.nl
+License: BSD
+Description: 
+        
+        GOZERBOT is a channel bot supporting conversations in irc channels
+        and jabber conference rooms. It is mainly used to send notifications (RSS,
+        nagios, etc.) and making custom commands available for the channel. More then 
+        just a channel bot GOZERBOT aims to provide a platform for the user to 
+        program his own bot and make it into something thats usefull. This is done 
+        with a plugin structure that makes it easy to program your own plugins. 
+        
+        GOZERBOT comes with some batteries included.
+        
+        
+Platform: UNKNOWN
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: BSD License
+Classifier: Operating System :: Unix
+Classifier: Programming Language :: Python
+Classifier: Topic :: Communications :: Chat :: Internet Relay Chat
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
